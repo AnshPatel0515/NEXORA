@@ -1,0 +1,323 @@
+
+/* =========================================
+   NEXORA PREMIUM NAVBAR
+========================================= */
+
+.nexora-navbar {
+    width: 100%;
+    min-height: 100px;
+    padding: 20px 34px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 28px;
+
+    background: #080d1d;
+    border-bottom: 1px solid rgba(75, 110, 180, 0.2);
+
+    box-sizing: border-box;
+    position: relative;
+    z-index: 100;
+
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+/* LEFT NAVIGATION */
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+
+    flex: 1;
+    min-width: 0;
+
+    /* Space for the three-dot menu button */
+    padding-left: 62px;
+    box-sizing: border-box;
+}
+
+.navbar-tabs {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    gap: 22px;
+    flex-wrap: nowrap;
+}
+
+.navbar-tab {
+    position: relative;
+
+    padding: 17px 15px;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: #a0abc0;
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 650;
+    letter-spacing: 0.15px;
+
+    cursor: pointer;
+    white-space: nowrap;
+
+    transition: all 0.25s ease;
+}
+
+.navbar-tab:hover {
+    color: #ffffff;
+}
+
+.navbar-tab.active {
+    color: #43baff;
+    font-weight: 700;
+}
+
+.navbar-tab.active::after {
+    content: "";
+
+    position: absolute;
+    bottom: -16px;
+    left: 12px;
+    right: 12px;
+
+    height: 4px;
+
+    border-radius: 20px;
+
+    background: linear-gradient(
+        90deg,
+        #2196ff,
+        #a855f7
+    );
+
+    box-shadow: 0 0 14px rgba(65, 125, 255, 0.55);
+}
+
+/* RIGHT NAVIGATION */
+
+.navbar-right {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 14px;
+    flex-shrink: 0;
+}
+
+/* SEARCH AND NOTIFICATION */
+
+.navbar-icon {
+    width: 46px;
+    height: 46px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 13px;
+
+    color: #aab7ce;
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.navbar-icon:hover {
+    background: rgba(54, 113, 255, 0.13);
+    border-color: rgba(74, 137, 255, 0.3);
+    color: #ffffff;
+}
+
+/* NOTIFICATION DOT */
+
+.notification-bell {
+    position: relative;
+}
+
+.navbar-notification-dot {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+    background: #f43f8c;
+
+    box-shadow: 0 0 9px #f43f8c;
+}
+
+/* CREATE BUTTON */
+
+.navbar-create {
+    min-height: 46px;
+    padding: 0 20px;
+
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    border: none;
+    border-radius: 13px;
+
+    background: linear-gradient(
+        135deg,
+        #278bff,
+        #8246f5
+    );
+
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 650;
+
+    white-space: nowrap;
+    cursor: pointer;
+
+    box-shadow: 0 4px 16px rgba(79, 70, 229, 0.28);
+
+    transition: 0.25s ease;
+}
+
+.navbar-create:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 22px rgba(79, 70, 229, 0.4);
+}
+
+/* OWNER BUTTON */
+
+.navbar-owner {
+    min-height: 46px;
+    padding: 0 18px;
+
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    background: rgba(19, 32, 58, 0.8);
+
+    border: 1px solid rgba(75, 110, 180, 0.35);
+    border-radius: 13px;
+
+    color: #b6c2d8;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 550;
+
+    white-space: nowrap;
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.navbar-owner:hover {
+    background: rgba(38, 57, 95, 0.8);
+    border-color: #397cff;
+    color: #ffffff;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .nexora-navbar {
+        padding: 18px 22px;
+        gap: 12px;
+    }
+
+    .navbar-left {
+        padding-left: 48px;
+    }
+
+    .navbar-tabs {
+        gap: 8px;
+    }
+
+    .navbar-tab {
+        padding: 15px 10px;
+        font-size: 14px;
+    }
+
+    .navbar-right {
+        gap: 7px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .nexora-navbar {
+        min-height: auto;
+        padding: 14px;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .navbar-left {
+        width: 100%;
+        flex: 1 1 100%;
+        padding-left: 0;
+        overflow-x: auto;
+    }
+
+    .navbar-tabs {
+        width: max-content;
+        gap: 5px;
+    }
+
+    .navbar-tab {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .navbar-tab.active::after {
+        bottom: -4px;
+        left: 9px;
+        right: 9px;
+    }
+
+    .navbar-right {
+        width: 100%;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+
+    .navbar-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .navbar-create,
+    .navbar-owner {
+        min-height: 40px;
+        padding: 0 12px;
+        font-size: 13px;
+    }
+}

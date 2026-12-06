@@ -1,0 +1,440 @@
+@import "tailwindcss";
+
+/* ===========================
+   NEXORA DESIGN SYSTEM
+=========================== */
+
+:root {
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  --background: #030711;
+  --sidebar: #060d1c;
+  --panel: #09162b;
+  --panel-light: #0c1d36;
+
+  --blue: #168cff;
+  --cyan: #00d4ff;
+  --purple: #925cff;
+
+  --text: #eaf4ff;
+  --muted: #8297b5;
+
+  --border: rgba(45, 142, 255, 0.25);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-size: 14px;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* GLOBAL SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030711;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #167bff;
+  border-radius: 10px;
+}
+
+/* NEON EFFECT */
+
+.neon-border {
+  border: 1px solid var(--border);
+  box-shadow: 0 0 15px rgba(22, 140, 255, 0.08);
+}
+
+.neon-text {
+  color: var(--cyan);
+  text-shadow: 0 0 12px rgba(0, 212, 255, 0.4);
+}
+
+/* GLASS PANEL */
+
+.glass-panel {
+  background: rgba(9, 22, 43, 0.88);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(15px);
+  border-radius: 12px;
+}
+
+/* ANIMATIONS */
+
+@keyframes glowPulse {
+  0%, 100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.55;
+  }
+}
+
+.glow-pulse {
+  animation: glowPulse 2s infinite;
+}
+
+@keyframes floating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.float-animation {
+  animation: floating 3s ease-in-out infinite;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 13px;
+  }
+}
+/* =================================
+   NEXORA LIGHT THEME
+================================= */
+
+[data-theme="light"] {
+  --background: #f2f6fc;
+  --sidebar: #ffffff;
+  --panel: #ffffff;
+  --panel-light: #edf3fb;
+  --text: #17243a;
+  --muted: #64748b;
+  --border: rgba(50, 100, 170, 0.2);
+
+  color: var(--text);
+  background: var(--background);
+}
+
+[data-theme="light"] .nexora-main,
+[data-theme="light"] .nexora-content {
+  background: #f2f6fc;
+  color: #17243a;
+}
+
+[data-theme="light"] .nexora-navbar,
+[data-theme="light"] .settings-navigation,
+[data-theme="light"] .settings-panel,
+[data-theme="light"] .project-card,
+[data-theme="light"] .tool-card,
+[data-theme="light"] .agent-card,
+[data-theme="light"] .project-stat-card,
+[data-theme="light"] .tools-stat-card,
+[data-theme="light"] .agent-overview-card,
+[data-theme="light"] .agent-chat-page,
+[data-theme="light"] .project-modal,
+[data-theme="light"] .tool-modal,
+[data-theme="light"] .agent-modal {
+  background: #ffffff;
+  color: #17243a;
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] h1,
+[data-theme="light"] h2,
+[data-theme="light"] h3,
+[data-theme="light"] h4 {
+  color: #17243a;
+}
+
+[data-theme="light"] p,
+[data-theme="light"] .project-description,
+[data-theme="light"] .agent-role,
+[data-theme="light"] .tool-card p {
+  color: #64748b;
+}
+
+[data-theme="light"] .settings-field input,
+[data-theme="light"] .settings-field select,
+[data-theme="light"] .project-modal form input,
+[data-theme="light"] .project-modal form textarea,
+[data-theme="light"] .project-modal form select,
+[data-theme="light"] .tool-modal form input,
+[data-theme="light"] .tool-modal form textarea,
+[data-theme="light"] .agent-modal form input,
+[data-theme="light"] .agent-modal form select,
+[data-theme="light"] .agent-modal form textarea {
+  background: #f8fafc;
+  color: #17243a;
+  border-color: #cbd8e8;
+}
+
+[data-theme="light"] .settings-nav-item {
+  color: #52647d;
+}
+
+[data-theme="light"] .settings-nav-item.selected {
+  color: #087cff;
+  background: #e7f2ff;
+}
+
+[data-theme="light"] .agent-chat-input,
+[data-theme="light"] .chat-message-content {
+  background: #f0f5fc;
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] .agent-chat-input input {
+  color: #17243a;
+}
+
+[data-theme="light"] .chat-message-content p {
+  color: #26374e;
+}
+
+[data-theme="light"] .projects-search,
+[data-theme="light"] .tools-search,
+[data-theme="light"] .agent-search {
+  background: #ffffff;
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] .projects-search input,
+[data-theme="light"] .tools-search input,
+[data-theme="light"] .agent-search input {
+  color: #17243a;
+}
+
+[data-theme="light"] .mcp-server-card,
+[data-theme="light"] .security-information,
+[data-theme="light"] .model-information {
+  background: #f8fafc;
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] .settings-toggle-row {
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] .settings-demo-notice,
+[data-theme="light"] .projects-demo-notice,
+[data-theme="light"] .mcp-notice,
+[data-theme="light"] .agent-demo-notice {
+  background: #eaf3ff;
+  color: #52647d;
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] .project-progress-bar {
+  background: #dce6f3;
+}
+
+[data-theme="light"] .nexora-sidebar {
+  background: #ffffff;
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] .nexora-menu-item {
+  color: #52647d;
+}
+
+[data-theme="light"] .nexora-menu-item.active {
+  color: #087cff;
+  background: #e7f2ff;
+}
+
+[data-theme="light"] .navbar-tab {
+  color: #52647d;
+}
+
+[data-theme="light"] .sidebar-toggle {
+  background: #ffffff;
+  color: #087cff;
+}
+
+[data-theme="light"] .navbar-icon,
+[data-theme="light"] .navbar-owner {
+  color: #52647d;
+  background: #f8fafc;
+  border-color: #dce6f3;
+}/* =================================
+   NEXORA LIGHT THEME
+================================= */
+
+[data-theme="light"] {
+  --background: #f2f6fc;
+  --sidebar: #ffffff;
+  --panel: #ffffff;
+  --panel-light: #edf3fb;
+  --text: #17243a;
+  --muted: #64748b;
+  --border: rgba(50, 100, 170, 0.2);
+
+  color: var(--text);
+  background: var(--background);
+}
+
+[data-theme="light"] .nexora-main,
+[data-theme="light"] .nexora-content {
+  background: #f2f6fc;
+  color: #17243a;
+}
+
+[data-theme="light"] .nexora-navbar,
+[data-theme="light"] .settings-navigation,
+[data-theme="light"] .settings-panel,
+[data-theme="light"] .project-card,
+[data-theme="light"] .tool-card,
+[data-theme="light"] .agent-card,
+[data-theme="light"] .project-stat-card,
+[data-theme="light"] .tools-stat-card,
+[data-theme="light"] .agent-overview-card,
+[data-theme="light"] .agent-chat-page,
+[data-theme="light"] .project-modal,
+[data-theme="light"] .tool-modal,
+[data-theme="light"] .agent-modal {
+  background: #ffffff;
+  color: #17243a;
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] h1,
+[data-theme="light"] h2,
+[data-theme="light"] h3,
+[data-theme="light"] h4 {
+  color: #17243a;
+}
+
+[data-theme="light"] p,
+[data-theme="light"] .project-description,
+[data-theme="light"] .agent-role,
+[data-theme="light"] .tool-card p {
+  color: #64748b;
+}
+
+[data-theme="light"] .settings-field input,
+[data-theme="light"] .settings-field select,
+[data-theme="light"] .project-modal form input,
+[data-theme="light"] .project-modal form textarea,
+[data-theme="light"] .project-modal form select,
+[data-theme="light"] .tool-modal form input,
+[data-theme="light"] .tool-modal form textarea,
+[data-theme="light"] .agent-modal form input,
+[data-theme="light"] .agent-modal form select,
+[data-theme="light"] .agent-modal form textarea {
+  background: #f8fafc;
+  color: #17243a;
+  border-color: #cbd8e8;
+}
+
+[data-theme="light"] .settings-nav-item {
+  color: #52647d;
+}
+
+[data-theme="light"] .settings-nav-item.selected {
+  color: #087cff;
+  background: #e7f2ff;
+}
+
+[data-theme="light"] .agent-chat-input,
+[data-theme="light"] .chat-message-content {
+  background: #f0f5fc;
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] .agent-chat-input input {
+  color: #17243a;
+}
+
+[data-theme="light"] .chat-message-content p {
+  color: #26374e;
+}
+
+[data-theme="light"] .projects-search,
+[data-theme="light"] .tools-search,
+[data-theme="light"] .agent-search {
+  background: #ffffff;
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] .projects-search input,
+[data-theme="light"] .tools-search input,
+[data-theme="light"] .agent-search input {
+  color: #17243a;
+}
+
+[data-theme="light"] .mcp-server-card,
+[data-theme="light"] .security-information,
+[data-theme="light"] .model-information {
+  background: #f8fafc;
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] .settings-toggle-row {
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] .settings-demo-notice,
+[data-theme="light"] .projects-demo-notice,
+[data-theme="light"] .mcp-notice,
+[data-theme="light"] .agent-demo-notice {
+  background: #eaf3ff;
+  color: #52647d;
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] .project-progress-bar {
+  background: #dce6f3;
+}
+
+[data-theme="light"] .nexora-sidebar {
+  background: #ffffff;
+  border-color: #dce6f3;
+}
+
+[data-theme="light"] .nexora-menu-item {
+  color: #52647d;
+}
+
+[data-theme="light"] .nexora-menu-item.active {
+  color: #087cff;
+  background: #e7f2ff;
+}
+
+[data-theme="light"] .navbar-tab {
+  color: #52647d;
+}
+
+[data-theme="light"] .sidebar-toggle {
+  background: #ffffff;
+  color: #087cff;
+}
+
+[data-theme="light"] .navbar-icon,
+[data-theme="light"] .navbar-owner {
+  color: #52647d;
+  background: #f8fafc;
+  border-color: #dce6f3;
+}

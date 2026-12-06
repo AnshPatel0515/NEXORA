@@ -1,0 +1,303 @@
+/* =====================================
+   NEXORA PREMIUM SIDEBAR
+===================================== */
+
+.sidebar-toggle {
+  position: fixed;
+  top: 19px;
+  left: 18px;
+  z-index: 1200;
+
+  width: 43px;
+  height: 43px;
+
+  display: grid;
+  place-items: center;
+
+  color: #58caff;
+  background: rgba(9, 22, 43, 0.95);
+  border: 1px solid rgba(45, 142, 255, 0.4);
+  border-radius: 12px;
+
+  backdrop-filter: blur(15px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.sidebar-toggle:hover {
+  color: white;
+  background: linear-gradient(135deg, #087cff, #7048ff);
+  box-shadow: 0 0 22px rgba(0, 145, 255, 0.35);
+  transform: translateY(-2px);
+}
+
+/* SIDEBAR CONTAINER */
+
+.nexora-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+
+  width: 275px;
+  padding: 24px 17px;
+
+  display: flex;
+  flex-direction: column;
+
+  background:
+    radial-gradient(
+      circle at 0% 0%,
+      rgba(40, 100, 220, 0.12),
+      transparent 35%
+    ),
+    rgba(5, 12, 27, 0.98);
+
+  border-right: 1px solid rgba(45, 142, 255, 0.22);
+
+  backdrop-filter: blur(25px);
+
+  z-index: 1100;
+
+  transform: translateX(-100%);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #263e66 transparent;
+}
+
+.nexora-sidebar.sidebar-open {
+  transform: translateX(0);
+}
+
+/* OVERLAY */
+
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.68);
+  backdrop-filter: blur(5px);
+
+  z-index: 1050;
+}
+
+/* BRAND */
+
+.nexora-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 8px 7px 27px;
+  border-bottom: 1px solid rgba(45, 142, 255, 0.17);
+}
+
+.nexora-logo {
+  width: 47px;
+  height: 47px;
+
+  display: grid;
+  place-items: center;
+
+  color: white;
+  background: linear-gradient(135deg, #087cff, #7048ff);
+  border-radius: 13px;
+
+  box-shadow: 0 0 22px rgba(80, 90, 255, 0.28);
+}
+
+.nexora-brand h2 {
+  font-size: 22px;
+  font-weight: 850;
+  letter-spacing: 2.5px;
+  color: white;
+}
+
+.nexora-brand span {
+  display: block;
+  color: #8297b5;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+  margin-top: 5px;
+}
+
+.sidebar-close {
+  margin-left: auto;
+  background: transparent;
+  border: none;
+  color: #8297b5;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar-close:hover {
+  color: white;
+  transform: rotate(90deg);
+}
+
+/* SECTION LABEL */
+
+.sidebar-section-label {
+  color: #7288a9;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.8px;
+  margin: 29px 10px 14px;
+}
+
+/* MENU */
+
+.nexora-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.nexora-menu-item {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 13px 14px;
+
+  color: #91a6c3;
+
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 11px;
+
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.15px;
+
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.nexora-menu-item svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  transition: 0.25s;
+}
+
+.nexora-menu-item:hover {
+  color: #ffffff;
+  background: rgba(22, 140, 255, 0.09);
+  border-color: rgba(45, 142, 255, 0.13);
+  transform: translateX(3px);
+}
+
+.nexora-menu-item:hover svg {
+  color: #48baff;
+}
+
+.nexora-menu-item.active {
+  color: #57caff;
+
+  background:
+    linear-gradient(
+      100deg,
+      rgba(22, 140, 255, 0.17),
+      rgba(112, 72, 255, 0.10)
+    );
+
+  border-color: rgba(22, 140, 255, 0.3);
+
+  box-shadow:
+    inset 3px 0 0 #299cff,
+    0 5px 18px rgba(22, 100, 255, 0.08);
+}
+
+.nexora-menu-item.active svg {
+  color: #50baff;
+  filter: drop-shadow(0 0 6px rgba(50, 170, 255, 0.35));
+}
+
+/* SIDEBAR BOTTOM */
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+/* AI CARD */
+
+.sidebar-ai-card {
+  position: relative;
+  overflow: hidden;
+
+  margin-top: 28px;
+  padding: 19px;
+
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(130, 80, 255, 0.22),
+      transparent 50%
+    ),
+    linear-gradient(
+      135deg,
+      rgba(22, 140, 255, 0.13),
+      rgba(146, 92, 255, 0.12)
+    );
+
+  border: 1px solid rgba(75, 135, 255, 0.25);
+  border-radius: 14px;
+
+  color: #52caff;
+}
+
+.sidebar-ai-card h4 {
+  color: white;
+  font-size: 15px;
+  font-weight: 750;
+  margin-top: 11px;
+}
+
+.sidebar-ai-card p {
+  color: #9aacc9;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-top: 9px;
+}
+
+.sidebar-version {
+  display: block;
+  color: #7186a5;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-top: 19px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .nexora-sidebar {
+    width: 285px;
+    padding: 20px 15px;
+  }
+
+  .sidebar-toggle {
+    width: 40px;
+    height: 40px;
+  }
+
+  .nexora-brand h2 {
+    font-size: 20px;
+  }
+
+  .nexora-menu-item {
+    padding: 13px;
+    font-size: 13px;
+  }
+}
