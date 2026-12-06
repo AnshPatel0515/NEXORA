@@ -38,7 +38,7 @@ NEXORA/
 Getting Started
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/NEXORA.git
+git clone https://github.com/AnshPatel0515/NEXORA.git
 cd NEXORA
 Follow the frontend and backend setup instructions in their respective folders.
 
